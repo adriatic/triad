@@ -46,20 +46,9 @@ Checked against Anthropic's setup page, https://code.claude.com/docs/en/setup. I
    `curl -fsSL https://claude.ai/install.sh | bash`
 3. Close the terminal window and open a new one. Type `claude --version` and press Return. Expected: a version number. If `claude` is not found, follow "Fix your PATH" on https://code.claude.com/docs/en/troubleshoot-install.
 
-The first time Claude Code starts (step 3 below), it opens a browser page to sign in with your Claude account.
+The first time Claude Code starts (step 2 below), it opens a browser page to sign in with your Claude account.
 
-## 2. Connect Claude Code to GitHub
-
-Claude Code does all git and GitHub work; you sign in once, yourself.
-
-1. Start Claude Code (as in step 3) and paste this at its input line marked ❯, then approve the commands it asks to run:
-   `Install git and the GitHub CLI (gh) on this computer, following GitHub's official instructions at https://github.com/cli/cli#installation for this operating system. Then tell me the exact command I must run myself to sign in to GitHub, and stop. Do not run the sign-in yourself.`
-2. In a second terminal window (not the Claude Code one), type `gh auth login` and press Return. Answer: GitHub.com, HTTPS, Yes to authenticate git, Login with a web browser. Copy the one-time code it shows, press Return, and paste the code into the GitHub page that opens.
-3. In the same window, type `gh auth status` and press Return. Expected: "Logged in to github.com account" and your GitHub name.
-
-The sign-in is the one moment a credential is entered, and it stays in your hands.
-
-## 3. Start Claude Code in its own window
+## 2. Start Claude Code in its own window
 
 Give every project its own terminal window. Claude Code does its git work in the folder it was started in, so two projects sharing one window can put commits in the wrong repository.
 
@@ -72,6 +61,17 @@ Give every project its own terminal window. Claude Code does its git work in the
 6. Optional, on the Mac: click **Shell**, then **Edit Title**, and name the window after the project.
 
 **Make the text readable.** Coloured terminal profiles can leave Claude Code's grey hints nearly invisible. On the Mac, press cmd+I in the Claude Code window, click **Settings**, and choose **Basic**. Then, at the ❯ line, type `/theme`, press Return, and choose the theme that matches the background.
+
+## 3. Connect Claude Code to GitHub
+
+Claude Code does all git and GitHub work; you sign in once, yourself.
+
+1. Start Claude Code (as in step 2) and paste this at its input line marked ❯, then approve the commands it asks to run:
+   `Install git and the GitHub CLI (gh) on this computer, following GitHub's official instructions at https://github.com/cli/cli#installation for this operating system. Then tell me the exact command I must run myself to sign in to GitHub, and stop. Do not run the sign-in yourself.`
+2. In a second terminal window (not the Claude Code one), type `gh auth login` and press Return. Answer: GitHub.com, HTTPS, Yes to authenticate git, Login with a web browser. Copy the one-time code it shows, press Return, and paste the code into the GitHub page that opens.
+3. In the same window, type `gh auth status` and press Return. Expected: "Logged in to github.com account" and your GitHub name.
+
+The sign-in is the one moment a credential is entered, and it stays in your hands.
 
 ## 4. Give Claude Code its rules
 

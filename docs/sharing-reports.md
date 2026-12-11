@@ -10,7 +10,7 @@ Used by the project TRIAD was developed on.
 
 1. Claude Code creates a private repository for reports, for example `<your account>/<project>-reports`, and clones it into a folder on the developer's computer, for example a folder named CC-reports in the home folder.
 2. For every task, Claude Code writes `summary-task-<CODE>.md` in that folder, commits it, pushes it, and ends its reply with the commit hash.
-3. The developer connects that folder to Claude.ai once, through the Claude desktop app, so Claude.ai can open files in it (see "Connect the reports folder" in the setup guide).
+3. The developer connects that folder to Claude.ai once, through the Claude desktop app, so Claude.ai can open files in it (see step 6, "Keep the Claude desktop app open, and connect the reports folder", in [`setup.md`](setup.md)).
 4. The developer passes the hash; Claude.ai opens the folder, checks that its latest commit is that hash, and reads the report.
 
 Why a separate repository: the reports never mix with the project's code, the project can become public while the reports stay private, and the reports have a full history of their own.

@@ -47,7 +47,7 @@ The worked example:
 | `docs/typical-cycle.md` | The typical cycle in seven steps, and the merge as its own small cycle. |
 | `docs/working-rules.md` | The working rules, each born from a real mistake: for any setup, for hands-on testing, and project-specific examples. |
 | `docs/sharing-reports.md` | Two ways for the two Claudes to share reports: a private reports repository, or a local git repository. |
-| `templates/tracker.md` | The tracker: Now, Coming next, Last report read, Task register, How we work, and a History part with the Event log. |
+| `templates/tracker.md` | The tracker: Now, Coming next, Last report read, Current task, Task register, How we work, and a History part with the Event log. |
 | `templates/task.md` | A task message from Claude.ai to Claude Code. |
 | `templates/report.md` | A report from Claude Code, with steps and decisions for the developer. |
 | `templates/merge-evidence.md` | What is on record before a pull request is merged. |

@@ -72,10 +72,10 @@ Install it in the Ubuntu tab only: with WSL, `claude` is installed and started i
 
 ## W6. Connect Claude Code to GitHub
 
-**W6-1.** Do step 2, "Connect Claude Code to GitHub", of [`setup.md`](setup.md), in the Claude Code tab and a second Ubuntu tab.
+**W6-1.** Do step 3, "Connect Claude Code to GitHub", of [`setup.md`](setup.md), in the Claude Code tab and a second Ubuntu tab.
 
 **W6-2.** In the Claude Code tab, paste this at the ❯ line and press Enter:
-`Set my git user.name and user.email (ask me for both). Then create a new private GitHub repository named triad-hello under my account, make this folder (~/work/triad-hello) its local clone with a main branch, and push an initial commit containing only a README.md that says "TRIAD test project". Before every git command run git rev-parse --show-toplevel and confirm it is ~/work/triad-hello. Tell me the repository address when done.`
+`Set my git user.name and user.email (ask me for both, and suggest my GitHub no-reply address for user.email, so my own email address is not in public commits). Then create a new private GitHub repository named triad-hello under my account, make this folder (~/work/triad-hello) its local clone with a main branch, and push an initial commit containing only a README.md that says "TRIAD test project". Before every git command run git rev-parse --show-toplevel and confirm it is ~/work/triad-hello. Tell me the repository address when done.`
 Expected: the address of the new repository.
 
 ## W7. Give Claude Code its rules, and the reports folder
