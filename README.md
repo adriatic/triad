@@ -63,4 +63,4 @@ The worked example:
 
 ## Feedback
 
-Once this repository is public, ideas and questions go to GitHub Discussions, and defects in the guides or templates to Issues. Pull requests are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md).
+Ideas and questions go to [GitHub Discussions](https://github.com/adriatic/triad/discussions), and defects in the guides or templates to [Issues](https://github.com/adriatic/triad/issues). Pull requests are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md).
