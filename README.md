@@ -10,7 +10,7 @@ TRIAD (Tracker-Recorded, Independently Approved Development) is a way of buildin
 
 ## The key benefit: you stay in control
 
-The two Claudes never talk to each other. Every task and every report passes through your hands: you read the task before you paste it into Claude Code, and you give Claude.ai the report's hash, so it reads the report itself instead of a summary. Nothing passes between them, is merged or reaches a live database without your word.
+The two Claudes never talk to each other. Every task and every report passes through your hands: you read the task before you paste it into Claude Code, and you give Claude.ai the report's hash, so it reads the report itself instead of a summary. Nothing passes between them, is merged or reaches a live database without your word. You may hold back any task or report, and Claude.ai reads a report only after you pass it on: it never looks for one on its own.
 
 One Claude checks the other: Claude.ai did not write the code, so it can review it. And because the tracker remembers everything, a failed step or a night's sleep costs nothing: the next cycle starts where the last one ended.
 
@@ -18,7 +18,7 @@ One Claude checks the other: Claude.ai did not write the code, so it can review 
 
 1. **Request.** You write one line, for example "Let's start the next item." Claude.ai finds it in the tracker and asks any question only you can answer.
 2. **Task.** Claude.ai writes the task for Claude Code: where to start, what to build, what must not change, which tests to write and what the report must contain.
-3. **Check and submit.** You read the task, paste it into Claude Code and tell Claude.ai "Submitted".
+3. **Check and submit.** You read the task, paste it into Claude Code and tell Claude.ai "submitted" with the task's code, for example "submitted F3". A bare "submitted" is not recorded until Claude.ai has asked which task.
 4. **Build and report.** Claude Code builds, tests, opens a pull request and writes a report. Its last line is the report's commit hash.
 5. **The hash to Claude.ai.** You paste that one line into Claude.ai. Nothing else.
 6. **Review and test steps.** Claude.ai reads the report, checks it against the task, writes numbered test steps and sets out your decisions, each with its recommendation.

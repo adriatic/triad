@@ -4,7 +4,9 @@ TEMPLATE: a task message (MIT licence).
 How it is used:
 - Claude.ai writes the task, usually in the tracker, where it can be copied whole.
 - The developer reads it, may change it, and pastes it into Claude Code. Then
-  the developer tells Claude.ai "Submitted", and the time goes into the Event log.
+  the developer tells Claude.ai "submitted <task code>", for example "submitted F3",
+  and the time goes into the Event log. A bare "submitted" is not recorded until
+  Claude.ai has asked which task.
 - A task is self-contained: Claude Code needs nothing else to do it. It quotes
   the developer's decisions, so the reason for each step is on record.
 - Replace every <...>, and delete these comment lines.
