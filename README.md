@@ -42,7 +42,12 @@ The worked example:
 
 | Path | What it is |
 |---|---|
-| `templates/tracker.md` | The tracker: Now, Coming next, Last report read, Task register, How we work, and a History part with the Event log. |
+| `docs/setup.md` | Setting up TRIAD on a Mac or Linux: the three windows, Claude Code, GitHub, the reports folder and the first cycle. |
+| `docs/setup-windows.md` | Setting up TRIAD on Windows with WSL 2, step by step. |
+| `docs/typical-cycle.md` | The typical cycle in seven steps, and the merge as its own small cycle. |
+| `docs/working-rules.md` | The working rules, each born from a real mistake: for any setup, for hands-on testing, and project-specific examples. |
+| `docs/sharing-reports.md` | Two ways for the two Claudes to share reports: a private reports repository, or a local git repository. |
+| `templates/tracker.md` | The tracker: Now, Coming next, Last report read, Current task, Task register, How we work, and a History part with the Event log. |
 | `templates/task.md` | A task message from Claude.ai to Claude Code. |
 | `templates/report.md` | A report from Claude Code, with steps and decisions for the developer. |
 | `templates/merge-evidence.md` | What is on record before a pull request is merged. |
@@ -50,8 +55,6 @@ The worked example:
 | `templates/ready-check.sh` | An example script that checks whether a project is ready for the next task. |
 | `CONTRIBUTING.md` | How to send ideas, questions and fixes. |
 | `CODE_OF_CONDUCT.md` | The Contributor Covenant 2.1. |
-
-Guides for setting up TRIAD on a Mac and on Windows (WSL), the typical cycle and the working rules will follow in `docs/`.
 
 ## Licences
 

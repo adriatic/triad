@@ -40,6 +40,16 @@ In order: the first item is the next one started. Claude.ai reorders it on the d
 - **Result:** <one line: done as asked, or what is missing>
 - **Open decisions:** <codes, for example F3-D1, F3-D2; or "none">
 
+## Current task
+
+The task waiting to be submitted, in a block the developer can copy whole (see task.md). Empty when no task waits. When the developer writes "submitted <task code>", Claude.ai moves it to History and logs the time.
+
+### <F3> (<YYYY-MM-DD h:mm AM/PM>)
+
+```text
+<the whole task message>
+```
+
 ## Task register
 
 One row per task, newest first. A task's code is used everywhere: in the task, the branch, the pull request, the report and the log.
